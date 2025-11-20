@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="katas.GildedRose._Original.GildedRoseTests2" tests="12" skipped="0" failures="0" errors="0" timestamp="2025-11-20T03:18:01.390Z" hostname="stephen-ltmcuv6.internal.salesforce.com" time="0.007">
+  <properties/>
+  <testcase name="testQualityIsNeverNegative()" classname="katas.GildedRose._Original.GildedRoseTests2" time="0.002"/>
+  <testcase name="testSulfurasNeverChanges()" classname="katas.GildedRose._Original.GildedRoseTests2" time="0.001"/>
+  <testcase name="testBackstagePassesIncreaseBy2When10DaysOrLess()" classname="katas.GildedRose._Original.GildedRoseTests2" time="0.0"/>
+  <testcase name="testBackstagePassesQualityDropsTo0AfterConcert()" classname="katas.GildedRose._Original.GildedRoseTests2" time="0.0"/>
+  <testcase name="testNormalItemDecreasesInQualityAndSellIn()" classname="katas.GildedRose._Original.GildedRoseTests2" time="0.0"/>
+  <testcase name="testQualityNeverExceeds50()" classname="katas.GildedRose._Original.GildedRoseTests2" time="0.001"/>
+  <testcase name="testQualityDegradesTwiceAsFastAfterSellIn()" classname="katas.GildedRose._Original.GildedRoseTests2" time="0.0"/>
+  <testcase name="testBackstagePassesIncreaseInQuality()" classname="katas.GildedRose._Original.GildedRoseTests2" time="0.0"/>
+  <testcase name="testMultipleItemsUpdateCorrectly()" classname="katas.GildedRose._Original.GildedRoseTests2" time="0.0"/>
+  <testcase name="testAgedBrieIncreasesInQuality()" classname="katas.GildedRose._Original.GildedRoseTests2" time="0.0"/>
+  <testcase name="testAgedBrieIncreasesInQualityTwiceAsFastAfterSellIn()" classname="katas.GildedRose._Original.GildedRoseTests2" time="0.0"/>
+  <testcase name="testBackstagePassesIncreaseBy3When5DaysOrLess()" classname="katas.GildedRose._Original.GildedRoseTests2" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
